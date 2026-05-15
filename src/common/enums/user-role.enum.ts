@@ -1,0 +1,5 @@
+export enum UserRole {
+  BUYER = 'BUYER',
+  SOURCING = 'SOURCING',
+  MANUFACTURER = 'MANUFACTURER',
+}
